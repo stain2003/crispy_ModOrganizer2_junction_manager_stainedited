@@ -1,5 +1,9 @@
 # Mod Organizer 2 - Junction Manager
 
+## Custom branch: Collection management
+
+See [Collection management](COLLECTIONS.md) for the new import, tree, synchronization and safety rules. The upstream instructions below describe the original link manager behavior; Collection-specific rules take precedence.
+
 ## Description
 
 A small Windows plugin for Mod Organizer 2. Store a mod in a location
